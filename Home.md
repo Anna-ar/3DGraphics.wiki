@@ -1,4 +1,4 @@
-Welcome to the 3DGraphics wiki!
+# Welcome to the 3DGraphics wiki!
 ### _This project was made on December 2020 for the Graphics class._
 
 Requirements:
