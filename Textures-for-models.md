@@ -49,3 +49,7 @@ _In shader editor_
 ## Image texture for sushi plate
 
 ![platetexture](https://user-images.githubusercontent.com/57010343/95685699-31ce3e80-0c02-11eb-8681-480fefedff0c.jpg)
+
+## Image texture for chopsticks
+
+![chopstickstexture](https://user-images.githubusercontent.com/57010343/95685925-845c2a80-0c03-11eb-828c-44576c521cba.jpg)
